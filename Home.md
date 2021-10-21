@@ -84,10 +84,11 @@ Newton was the boss. Even though he died a virgin, he was the boss. There is a m
 The change of heat energy can then be converted to the rate of temperature by using the heat capacity of beer (assumed to be around C = 4200 J/kgK as it is for water), and the mass m is dependent on the type of container the beer is in. I remember this formula from kindergarten:
 
 
-dQ = mCdt = mC(t2-t1) <=> t2 = (1/mC)(dT + mCt1) = dT/mC + t1
+![heat cap eq](https://latex.codecogs.com/png.image?\dpi{110}%20dQ%20=%20mCdt%20=%20mC(t_{i+1}-t_{i})%20\implies%20t_{i+1}%20=%20\left(%20\frac{1}{mC}%20\right)(dQ%20+%20mCt_i)%20=%20\dfrac{dQ}{mC}%20+%20t_i)
 
 
-This is thus a second order differential equation, and we will therefore expect (spoiler alert) the temperature to follow an exponential-like function through time. However, this app solves the problem through simulation. 
+
+This is thus a second order differential equation, and we will therefore expect (spoiler alert) the temperature to follow an exponential-like function through time. However, this app solves the problem through simulation, where it iterates through time, where each time increment calculates the heat transfer and the temperature change of the beer. It terminates when the beers temperature is within 0.1 degrees of the target temperature, thus having a beer reaching the same temperature as its surrounding's an achievable goal.
 
 
 
