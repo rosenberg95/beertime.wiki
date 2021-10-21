@@ -77,7 +77,7 @@ Of course this (like EVERYTHING else in the universe) is has its foundation in p
 
 ## The Physics
 ### Newton's Law of Cooling
-Newton was the boss. Even though he died a virgin, he was the boss. There is a mathematical formulation of Newton's cooling law on [https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling](its Wikipedia page). To sum it up in words, it basically says that the rate of cooling (i.e. temperature change) is proportional to the change of temperature between the given body and its surroundings. Say, we consider the temperature of our beer as a function of time  ![T(t)](https://latex.codecogs.com/png.image?\dpi{110}%20T(t)), which is in some environment temperature ![T_env](https://latex.codecogs.com/png.image?\dpi{110}%20T_{env}), then the (heat) energy will will change depending on the beers surface area A and the heat transfer coefficient of the beer k as:
+Newton was the boss. Even though he died a virgin, he was the boss. There is a mathematical formulation of Newton's cooling law on [its Wikipedia page](https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling). To sum it up in words, it basically says that the rate of cooling (i.e. temperature change) is proportional to the change of temperature between the given body and its surroundings. Say, we consider the temperature of our beer as a function of time  ![T(t)](https://latex.codecogs.com/png.image?\dpi{110}%20T(t)), which is in some environment temperature ![T_env](https://latex.codecogs.com/png.image?\dpi{110}%20T_{env}), then the (heat) energy will will change depending on the beers surface area A and the heat transfer coefficient of the beer k as:
 
 ![equation](https://latex.codecogs.com/png.image?\dpi{110}%20\frac{dQ}{dt}%20=%20-kA(T(t)-T_{env}))
 
