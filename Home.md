@@ -25,6 +25,8 @@ Blablabla
 ## The Algorithm
 
 
+Kan man lave pseudokode?
+
 
 
  
