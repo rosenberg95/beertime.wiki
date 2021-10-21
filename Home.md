@@ -13,7 +13,7 @@ Billede.
 
 ### Small bottle (0.33 L)
 
-### Large bottle (0.75 L)'
+### Large bottle (0.75 L)
 
 # The Simulation
 
