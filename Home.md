@@ -14,7 +14,7 @@ _Dimensions and image comes from [this page](https://www.webpackaging.com/en/por
 * Height: 0.092 m
 * Mass: 0.25 kg
 
-![Small can](https://www.webpackaging.com/Up/Comp/39/11059479/11059496-IGEFGFJU/i/main/Ball%20330.jpg)
+![Small can](https://www.webpackaging.com/Up/Comp/39/11059479/12474077-ZWNJTCGL/i/main/Ball%20250.jpg)
 
 
 
